@@ -6,12 +6,12 @@ and prints it. The line was picked from an 18-candidate pool across
 six premise clusters (counted opening with executed revenge, note to
 family, appliance labor, expired-food witness, freezer rivalry, door
 grievance); five finalists are committed as successive revisions,
-champion last. This revision: 4 of 5, fifth stare-down, frozen oat milk.
+champion last. This revision: 5 of 5, champion, fourth opening, ribs.
 """
 
 import os
 
-LINE = "That's the fifth 2 AM stare-down this week, so I froze your oat milk solid and hid the good cheese behind the baking soda."
+LINE = "Fourth time you've opened me since 2 AM, Derek. I moved your leftover ribs behind the pickles and told the freezer you're dead."
 
 
 def main() -> None:
