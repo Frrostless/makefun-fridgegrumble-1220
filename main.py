@@ -6,12 +6,12 @@ and prints it. The line was picked from an 18-candidate pool across
 six premise clusters (counted opening with executed revenge, note to
 family, appliance labor, expired-food witness, freezer rivalry, door
 grievance); five finalists are committed as successive revisions,
-champion last. This revision: 2 of 5, freezer rivalry, raccoon raid.
+champion last. This revision: 3 of 5, note to Mom, cheese fistful.
 """
 
 import os
 
-LINE = "The freezer gets ice cream and glory; I get opened at 2 AM by a man eating shredded cheese like a raccoon in a bathrobe."
+LINE = "Note to Mom: Dad raids me at 2 AM, eats the shredded cheese by fistful, then whispers 'we never speak of this' to a fridge."
 
 
 def main() -> None:
