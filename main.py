@@ -6,12 +6,16 @@ and prints it. The line was picked from an 18-candidate pool across
 six premise clusters (counted opening with executed revenge, note to
 family, appliance labor, expired-food witness, freezer rivalry, door
 grievance); five finalists are committed as successive revisions,
-champion last. This revision: 5 of 5, champion, fourth opening, ribs.
+champion last. Revision 6 is an orthogonal challenger picked from a
+fresh 18-candidate pool across four clusters (health-food tribunal,
+expired-food will and evidence, note to family exposing the raider,
+strike negotiation), after revision 5 placed 531 of 4088 in round 1.
+This revision: 6, note to Jess, soup levels as evidence.
 """
 
 import os
 
-LINE = "Fourth time you've opened me since 2 AM, Derek. I moved your leftover ribs behind the pickles and told the freezer you're dead."
+LINE = "To Jess: Mark guards your soup all day, then at 2 AM eats half and tops it up with water. I have dates. I have levels."
 
 
 def main() -> None:
